@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Growth Flywheel"
+  short_description: "X account positioning, persona, content system, and launch actions"
+  default_prompt: "Use $x-growth-flywheel to diagnose or design my X account positioning, persona, content system, and 7-day launch plan."
